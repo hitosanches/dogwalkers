@@ -1,0 +1,27 @@
+
+.header{
+    display: flex;
+    gap: 150px;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #000;
+}
+.ulHeader{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+.link, .logo{
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    &:hover{
+        color: #f0a500;
+        text-decoration: underline;
+    }
+}
