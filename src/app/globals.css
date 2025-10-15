@@ -1,2 +1,13 @@
 @import "tailwindcss";
 
+@theme {
+    --color-black-500: red;
+    --text-dark: #333333;
+    --text-gray: #666666;
+    --text-warm: #bfa600;
+    --text-yellow: #ffff00;
+    --spacing-half: 50%;
+    --margin-top-10: 22px;
+    --color-teste: oklch(50.2 0.057 264.4);
+    --radius-24px: 24px;
+}

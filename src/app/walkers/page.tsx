@@ -1,7 +1,7 @@
 export default function Walkers() {
     return(
         <div>
-            <h1>lista de 'passeadores'</h1>
+            <h1>chame um 'passeadores'</h1>
         </div>
     )
 }
